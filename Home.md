@@ -7,13 +7,13 @@
 `nano origintrail_noderc`
 
 Format for JSON File
-{
+`{
 "node_wallet": "ethereumwalletaddress",
 "node_private_key": "privatekey of ethereum wallet",
 "network": {
 "hostname": "ipaddressofserver"
 }
-}
+}`
 
 
 2.Rename configuration file to .origintrail_noderc
